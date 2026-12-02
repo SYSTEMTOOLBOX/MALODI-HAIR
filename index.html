@@ -1,14 +1,13 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#d97e87" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Malodi Hair" />
-  <title>Malodi Hair</title>
-  <style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#276749">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Agenda Maria">
+<title>Agenda Maria</title>
+<style>
     :root{
       --rose:#d97e87;
       --rose-dark:#b95866;
@@ -147,502 +146,105 @@
       .form-grid{grid-template-columns:1fr}
       .full{grid-column:auto}
     }
-  </style>
+  
+:root{--rose:#276749;--rose-dark:#225b40;--rose-pale:#eaf5ee;--cream:#f7faf8;--ink:#172e24;--muted:#52665a;--line:#dce7df;--success:#236c43;--danger:#a92b36}
+html,body{background:#edf4ef}.app-shell{max-width:640px;padding-bottom:90px;box-shadow:none}.topbar{background:#f7faf8;gap:8px}.brand-dot{background:#276749;box-shadow:none}.brand-small{font-size:1.1rem}.main{padding:14px}.hero{background:none;padding:18px 16px 6px}.hero:after{display:none}.hero h1{font-family:inherit;font-weight:800;font-size:1.7rem;letter-spacing:-.04em}.hero p{font-size:.85rem}.primary-card{background:#276749;box-shadow:none;margin:12px 0;padding:16px;justify-content:center;gap:10px;font-weight:800;font-size:1.1rem}.summary-strip{grid-template-columns:1fr 1fr;background:#fff;margin:12px 0;gap:8px;padding:12px}.summary-item{border:none;text-align:left;padding:8px;border-radius:12px;background:#f7faf8}.summary-item .summary-value{font-size:1.35rem}.summary-item.debt .summary-value{color:#a92b36}.summary-item.full{grid-column:1/-1}.summary-label{font-size:.75rem}.summary-value{font-variant-numeric:tabular-nums}.calendar{background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px;margin:12px 0}.monthbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:6px}.monthbar strong{font-size:1.05rem;text-transform:capitalize}.monthbar button{border:1px solid var(--line);background:#fff;border-radius:10px;min-width:40px;height:40px;font-size:1.35rem;color:var(--ink)}.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.weekday{font-size:.72rem;color:var(--muted);padding:5px 0;font-weight:700}.day{border:1px solid transparent;background:#f7faf8;min-height:44px;border-radius:9px;color:var(--ink);font-weight:700;padding:4px 0;display:grid;place-items:center;align-content:center;gap:2px}.day.selected{background:#276749;color:white}.day.today:not(.selected){border-color:#276749}.dotrow{display:flex;gap:3px;height:5px}.dot{width:5px;height:5px;border-radius:50%;background:#c0333c}.dot.paid{background:#2b9956}.dot.planned{background:#6b7280}.day.selected .dot{outline:1px solid white}.section-head{align-items:center;margin-top:18px}.section-head h2{font-family:inherit;font-size:1.12rem;font-weight:800}.list-card{box-shadow:none;padding:14px}.list-card h3{overflow-wrap:anywhere}.pay{border:0;border-radius:12px;min-height:45px;padding:11px 15px;font-weight:850;font-size:.95rem;color:white;flex:1}.pay.red{background:#b42e3a}.pay.green{background:#247545}.pay:disabled{opacity:.7}.mini-btn{min-height:40px}.card-actions{align-items:center}.card-actions .mini-btn{flex:1}.amount{font-weight:850;font-size:1.1rem;white-space:nowrap}.statusline{margin:8px 0;font-size:.85rem}.statusline .due{color:#a92b36;font-weight:750}.pill.success{background:#e8f4ed;color:#236c43}.pill.warning{background:#f1f3f5;color:#46515b}.bottom-nav{grid-template-columns:repeat(3,1fr);max-width:640px}.nav-btn{min-height:52px;font-size:.78rem}.nav-btn.active{background:#e3f0e7;color:#225b40}.nav-btn .nav-icon{font-size:1.35rem}.demo-banner{background:#fff0d6;color:#62420a;padding:10px 14px;font-size:.82rem;font-weight:700;text-align:center}.demo-banner button{background:transparent;border:0;text-decoration:underline;color:inherit;font-weight:800}.page-header h1{font-family:inherit;font-size:1.65rem;font-weight:800}.modal-head h2{font-family:inherit;font-weight:800}.save-btn{background:#276749;box-shadow:none}.field input,.field select{min-width:0}.field label{color:var(--ink)}.field input:focus{border-color:#276749;box-shadow:0 0 0 3px #dceee2}.hint{font-size:.8rem;color:var(--muted);line-height:1.45}.total-debt{font-size:1.9rem;font-weight:850;color:#a92b36}.group-title{font-size:.85rem;font-weight:800;color:var(--muted);padding:5px 2px}.list-card .mini-btn.primary{color:#225b40;background:#eaf5ee;border-color:#dce7df}.toast{bottom:82px}.empty{background:white;border-color:#cdd9d0}.form-grid{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}.topbar .mini-btn{white-space:nowrap}.demo-banner[hidden]{display:none}
+@media(max-width:360px){.main{padding:10px}.calendar{padding:8px}.day{min-height:39px}.summary-item{padding:5px}.summary-item .summary-value{font-size:1.2rem}.form-grid{grid-template-columns:1fr}.full{grid-column:1}}
+</style>
 </head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <div class="brand-small"><div class="brand-dot">M</div><span>Malodi Hair</span></div>
-      <div class="top-actions">
-        <button class="icon-btn" id="quickSearch" aria-label="Cerca">⌕</button>
-        <button class="icon-btn" data-go="settings" aria-label="Impostazioni">⚙</button>
-      </div>
-    </header>
-
-    <section id="home" class="page active">
-      <div class="hero">
-        <div class="hero-kicker">Il tuo lavoro, tutto in ordine</div>
-        <h1>Malodi Hair</h1>
-        <p>Organizza clienti, formule e appuntamenti.</p>
-        <svg class="hair-line" viewBox="0 0 200 120" fill="none" aria-hidden="true">
-          <path d="M15 97C39 47 60 25 90 25c36 0 38 53 85 39" stroke="#d98e96" stroke-width="2" stroke-linecap="round"/>
-          <path d="M25 106C55 67 67 44 96 46c30 2 34 39 78 27" stroke="#c99a55" stroke-width="1.4" stroke-linecap="round"/>
-          <path d="M55 112c31-25 35-45 62-43 22 2 27 19 51 16" stroke="#e8b6b9" stroke-width="2.2" stroke-linecap="round"/>
-        </svg>
-      </div>
-      <main class="main">
-        <button class="primary-card" data-open="appointment">
-          <span class="primary-left"><span class="primary-icon">＋</span><strong>Nuovo appuntamento</strong></span>
-          <span style="font-size:1.7rem">›</span>
-        </button>
-
-        <div class="dashboard-grid">
-          <button class="feature-card" data-go="agenda"><span class="feature-icon">🗓️</span><span>Agenda</span></button>
-          <button class="feature-card" data-go="clients"><span class="feature-icon">👤</span><span>Clienti</span></button>
-          <button class="feature-card" data-go="formulas"><span class="feature-icon">🎨</span><span>Formule colore</span></button>
-          <button class="feature-card" data-go="inventory"><span class="feature-icon">🧴</span><span>Magazzino</span></button>
-          <button class="feature-card" data-go="income"><span class="feature-icon">💶</span><span>Incassi</span></button>
-          <button class="feature-card" data-go="photos"><span class="feature-icon">📸</span><span>Prima e dopo</span></button>
-          <button class="feature-card" data-go="notes"><span class="feature-icon">📝</span><span>Note trattamenti</span></button>
-          <button class="feature-card" data-go="products"><span class="feature-icon">✨</span><span>Prodotti</span></button>
-        </div>
-
-        <div class="summary-strip">
-          <div class="summary-item"><span class="summary-label">Appuntamenti oggi</span><span class="summary-value" id="todayCount">0</span></div>
-          <div class="summary-item"><span class="summary-label">Incasso stimato</span><span class="summary-value" id="todayRevenue">€0</span></div>
-          <div class="summary-item"><span class="summary-label">Prodotti in esaurimento</span><span class="summary-value" id="lowStockCount">0</span></div>
-        </div>
-
-        <div class="section-head"><h2>Prossimi appuntamenti</h2><button class="link-btn" data-go="agenda">Vedi tutto ›</button></div>
-        <div class="appointment-list" id="homeAppointments"></div>
-      </main>
-    </section>
-
-    <section id="agenda" class="page">
-      <div class="page-header"><h1>Agenda</h1><p>Tutti gli appuntamenti in ordine di data e ora.</p></div>
-      <div class="toolbar"><input class="search" id="agendaSearch" placeholder="Cerca cliente, servizio o data"><button class="add-btn" data-open="appointment">＋</button></div>
-      <div class="content-list" id="agendaList"></div>
-    </section>
-
-    <section id="clients" class="page">
-      <div class="page-header"><h1>Clienti</h1><p>Schede, contatti, preferenze e storico.</p></div>
-      <div class="toolbar"><input class="search" id="clientSearch" placeholder="Cerca una cliente"><button class="add-btn" data-open="client">＋</button></div>
-      <div class="content-list" id="clientList"></div>
-    </section>
-
-    <section id="formulas" class="page">
-      <div class="page-header"><h1>Formule colore</h1><p>Salva miscele, ossigeno, tempi e risultati.</p></div>
-      <div class="toolbar"><input class="search" id="formulaSearch" placeholder="Cerca cliente o formula"><button class="add-btn" data-open="formula">＋</button></div>
-      <div class="content-list" id="formulaList"></div>
-    </section>
-
-    <section id="inventory" class="page">
-      <div class="page-header"><h1>Magazzino</h1><p>Controlla quantità e prodotti in esaurimento.</p></div>
-      <div class="toolbar"><input class="search" id="inventorySearch" placeholder="Cerca prodotto"><button class="add-btn" data-open="inventory">＋</button></div>
-      <div class="content-list" id="inventoryList"></div>
-    </section>
-
-    <section id="income" class="page">
-      <div class="page-header"><h1>Incassi</h1><p>Riepilogo semplice del lavoro svolto.</p></div>
-      <div class="stats-grid">
-        <div class="stat-card"><span class="small muted">Questo mese</span><div class="big" id="monthIncome">€0</div><div class="progress"><span id="monthProgress" style="width:0%"></span></div></div>
-        <div class="stat-card"><span class="small muted">Appuntamenti completati</span><div class="big" id="completedCount">0</div><div class="small muted" id="averageTicket">Media €0</div></div>
-      </div>
-      <div class="content-list" id="incomeList"></div>
-    </section>
-
-    <section id="photos" class="page">
-      <div class="page-header"><h1>Prima e dopo</h1><p>Confronta i risultati e conserva lo storico.</p></div>
-      <div class="toolbar"><input class="search" id="photoSearch" placeholder="Cerca cliente"><button class="add-btn" data-open="photo">＋</button></div>
-      <div class="content-list" id="photoList"></div>
-    </section>
-
-    <section id="notes" class="page">
-      <div class="page-header"><h1>Note trattamenti</h1><p>Annotazioni libere collegate alle clienti.</p></div>
-      <div class="toolbar"><input class="search" id="noteSearch" placeholder="Cerca nelle note"><button class="add-btn" data-open="note">＋</button></div>
-      <div class="content-list" id="noteList"></div>
-    </section>
-
-    <section id="products" class="page">
-      <div class="page-header"><h1>Prodotti preferiti</h1><p>Una raccolta veloce di prodotti, marche e risultati.</p></div>
-      <div class="toolbar"><input class="search" id="productSearch" placeholder="Cerca prodotto o marca"><button class="add-btn" data-open="product">＋</button></div>
-      <div class="content-list" id="productList"></div>
-    </section>
-
-    <section id="settings" class="page">
-      <div class="page-header"><h1>Impostazioni</h1><p>Backup, ripristino e gestione dei dati.</p></div>
-      <div class="settings-grid">
-        <div class="settings-card">
-          <h3>Backup completo</h3>
-          <p>Scarica un file con clienti, appuntamenti, formule, magazzino, incassi e note. Le foto vengono incluse solo se non rendono il file troppo pesante.</p>
-          <div class="settings-actions"><button class="mini-btn primary" id="exportBackup">Scarica backup</button><label class="file-label">Ripristina backup<input type="file" id="importBackup" accept="application/json"></label></div>
-        </div>
-        <div class="settings-card">
-          <h3>Esporta clienti</h3>
-          <p>Crea un file CSV apribile con Excel o Fogli Google.</p>
-          <div class="settings-actions"><button class="mini-btn" id="exportClientsCsv">Esporta CSV</button></div>
-        </div>
-        <div class="settings-card">
-          <h3>Privacy</h3>
-          <p>I dati rimangono in questo dispositivo. Prima di cambiare telefono o cancellare i dati del browser, crea sempre un backup.</p>
-          <div class="privacy-note">Le fotografie e le informazioni sensibili delle clienti devono essere conservate con il loro consenso e protette con il blocco schermo del telefono.</div>
-        </div>
-        <div class="settings-card">
-          <h3>Azzeramento</h3>
-          <p>Cancella tutti i dati salvati sul dispositivo.</p>
-          <div class="settings-actions"><button class="mini-btn danger" id="resetData">Cancella tutti i dati</button></div>
-        </div>
-      </div>
-    </section>
-
-    <nav class="bottom-nav">
-      <button class="nav-btn active" data-go="home"><span class="nav-icon">⌂</span><span>Home</span></button>
-      <button class="nav-btn" data-go="agenda"><span class="nav-icon">🗓</span><span>Agenda</span></button>
-      <button class="nav-btn" data-go="clients"><span class="nav-icon">♙</span><span>Clienti</span></button>
-      <button class="nav-btn" data-go="formulas"><span class="nav-icon">◉</span><span>Formule</span></button>
-      <button class="nav-btn" data-go="settings"><span class="nav-icon">•••</span><span>Altro</span></button>
-    </nav>
-  </div>
-
-  <div class="modal" id="modal">
-    <div class="modal-panel">
-      <div class="modal-handle"></div>
-      <div class="modal-head"><h2 id="modalTitle">Nuovo</h2><button class="close-btn" id="closeModal">×</button></div>
-      <div id="modalBody"></div>
-    </div>
-  </div>
-  <div class="toast" id="toast"></div>
-
+<div class="app-shell">
+<header class="topbar"><div class="brand-small"><div class="brand-dot">M</div><span>Agenda Maria</span></div><button class="mini-btn" id="demoToggle">Prova demo</button></header>
+<div id="demoBanner" class="demo-banner" hidden>DEMO · dati inventati, non salvati. <button id="leaveDemo">Torna ai dati reali</button></div>
+<section id="home" class="page active">
+<div class="hero"><h1>Il mio calendario</h1><p>Appuntamenti, lavori e pagamenti.</p></div>
+<main class="main">
+<div class="summary-strip">
+<div class="summary-item"><span class="summary-label">Incassato nel mese*</span><span id="paidMonth" class="summary-value">0 €</span></div>
+<div class="summary-item debt"><span class="summary-label">Da incassare nel mese*</span><span id="dueMonth" class="summary-value">0 €</span></div>
+<div class="summary-item"><span class="summary-label">Totale incassato (sempre)</span><span id="paidAll" class="summary-value">0 €</span></div>
+<div class="summary-item"><span class="summary-label">Lavori svolti nel mese*</span><span id="earnedMonth" class="summary-value">0 €</span></div>
+</div>
+<div class="hint">* Riepilogo per mese del lavoro, anche se pagato successivamente. I lavori futuri non sono crediti scaduti.</div>
+<button class="primary-card" id="newJob">＋ Nuovo lavoro</button>
+<div class="calendar">
+<div class="monthbar"><button id="prev" aria-label="Mese precedente">‹</button><strong id="monthTitle"></strong><button id="next" aria-label="Mese successivo">›</button></div>
+<div class="days" id="calendarDays"></div>
+<div class="hint" style="margin-top:10px">● <span style="color:#247545">Pagato</span> · <span style="color:#a92b36">● Da pagare</span> · <span style="color:#52665a">● Programmato</span></div>
+</div>
+<div class="section-head"><h2 id="selectedTitle"></h2><button class="link-btn" id="today">Oggi</button></div>
+<div class="appointment-list" id="dayList"></div>
+<div class="section-head"><h2>Appuntamenti del mese</h2></div><div class="appointment-list" id="monthList"></div>
+</main></section>
+<section id="debts" class="page"><div class="page-header"><h1>Da incassare</h1><p>Tutti i lavori svolti che non sono stati pagati per intero.</p></div><main class="main"><div class="stat-card"><div class="small muted">Totale da ricevere · tutti i mesi</div><div id="debtTotal" class="total-debt">0 €</div><div id="debtCount" class="hint"></div></div><div id="debtList" class="appointment-list" style="margin-top:16px"></div></main></section>
+<section id="settings" class="page"><div class="page-header"><h1>Impostazioni</h1><p>I dati sono conservati nel browser di questo dispositivo.</p></div><div class="settings-grid"><div class="settings-card"><h3>Backup dei lavori</h3><p>Salva una copia prima di cambiare telefono o cancellare i dati del browser. Il file contiene informazioni private: non condividerlo pubblicamente.</p><div class="settings-actions"><button class="mini-btn primary" id="exportBackup">Scarica backup</button><label class="file-label">Ripristina backup<input type="file" id="importBackup" accept=".json,application/json"></label></div></div><div class="settings-card"><h3>Privacy</h3><p>Non inviamo nomi o importi a GitHub o a un server. I dati reali non sono sincronizzati tra telefoni e non sono cifrati dall'app. Proteggi il telefono con il blocco schermo.</p><p>Puoi aggiungere la pagina alla schermata Home dal menu del browser.</p></div></div></section>
+<nav class="bottom-nav"><button class="nav-btn active" data-go="home"><span class="nav-icon">▦</span>Calendario</button><button class="nav-btn" data-go="debts"><span class="nav-icon" style="color:#a92b36">€</span><span id="debtNav">Da incassare</span></button><button class="nav-btn" data-go="settings"><span class="nav-icon">⚙</span>Altro</button></nav>
+</div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-panel"><div class="modal-handle"></div><div class="modal-head"><h2 id="modalTitle">Nuovo lavoro</h2><button class="close-btn" id="close" type="button" aria-label="Chiudi">×</button></div>
+<form id="jobForm"><div class="form-grid">
+<div class="field full"><label for="person">Nome della persona</label><input id="person" required maxlength="100" placeholder="Es. Anna" list="people" autocomplete="off"><datalist id="people"></datalist></div>
+<div class="field"><label for="date">Data</label><input id="date" type="date" required></div><div class="field"><label for="time">Ora (facoltativa)</label><input id="time" type="time"></div>
+<div class="field"><label for="price">Compenso totale (€)</label><input id="price" type="number" step="0.01" min="0" max="999999" inputmode="decimal" required placeholder="45"></div>
+<div class="field"><label for="received">Già ricevuto (€)</label><input id="received" type="number" step="0.01" min="0" max="999999" inputmode="decimal" required value="0"></div>
+<div class="field full"><label for="workStatus">Stato del lavoro</label><select id="workStatus"><option value="planned">Programmato / da fare</option><option value="done">Svolto</option></select></div>
+<div class="field full"><label for="notes">Note (facoltative)</label><textarea id="notes" maxlength="500" placeholder="Indirizzo, orario di fine o altre informazioni"></textarea></div>
+</div><div class="form-actions"><button type="button" class="cancel-btn" id="cancel">Annulla</button><button type="submit" class="save-btn">Salva lavoro</button></div></form></div></div>
+<div id="toast" class="toast" role="status"></div>
 <script>
-(() => {
-  const KEY = 'malodiHairDataV1';
-  const emptyData = () => ({
-    clients: [], appointments: [], formulas: [], inventory: [], notes: [], products: [], photos: []
-  });
-  let data = loadData();
-  let activePage = 'home';
-  let currentFilter = 'all';
-
-  const $ = (s, root=document) => root.querySelector(s);
-  const $$ = (s, root=document) => [...root.querySelectorAll(s)];
-  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2,8);
-  const esc = (v='') => String(v).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-  const euro = n => new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR',maximumFractionDigits:2}).format(Number(n)||0);
-  const dateIt = d => d ? new Intl.DateTimeFormat('it-IT',{day:'2-digit',month:'short',year:'numeric'}).format(new Date(d+'T12:00:00')) : '';
-  const todayISO = () => new Date().toISOString().slice(0,10);
-  const thisMonth = () => new Date().toISOString().slice(0,7);
-  const formatDateTime = a => `${dateIt(a.date)} · ${a.time || ''}`;
-  const clientName = id => data.clients.find(c=>c.id===id)?.name || 'Cliente non specificata';
-  const safeJSON = obj => JSON.stringify(obj);
-
-  function loadData(){
-    try{
-      const saved = JSON.parse(localStorage.getItem(KEY));
-      return {...emptyData(), ...(saved || {})};
-    }catch(e){ return emptyData(); }
-  }
-  function saveData(){
-    try{ localStorage.setItem(KEY, JSON.stringify(data)); }
-    catch(e){ toast('Memoria piena: elimina qualche foto o crea un backup.'); }
-    renderAll();
-  }
-  function toast(msg){
-    const t=$('#toast'); t.textContent=msg; t.classList.add('show');
-    clearTimeout(toast.timer); toast.timer=setTimeout(()=>t.classList.remove('show'),2300);
-  }
-  function go(page){
-    activePage=page;
-    $$('.page').forEach(p=>p.classList.toggle('active',p.id===page));
-    $$('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.go===page || (['inventory','income','photos','notes','products'].includes(page)&&b.dataset.go==='settings')));
-    window.scrollTo({top:0,behavior:'smooth'});
-    renderAll();
-  }
-
-  function renderAll(){
-    renderHome(); renderAgenda(); renderClients(); renderFormulas(); renderInventory(); renderIncome(); renderPhotos(); renderNotes(); renderProducts();
-  }
-
-  function renderHome(){
-    const today=todayISO();
-    const todays=data.appointments.filter(a=>a.date===today && a.status!=='cancelled');
-    $('#todayCount').textContent=todays.length;
-    $('#todayRevenue').textContent=euro(todays.reduce((s,a)=>s+(Number(a.price)||0),0));
-    $('#lowStockCount').textContent=data.inventory.filter(i=>Number(i.qty)<=Number(i.min)).length;
-    const upcoming=data.appointments.filter(a=>a.status!=='cancelled' && `${a.date}T${a.time||'00:00'}`>=new Date().toISOString().slice(0,16)).sort(sortAppointments).slice(0,4);
-    $('#homeAppointments').innerHTML=upcoming.length?upcoming.map(a=>`
-      <button class="appointment-card" data-edit-appointment="${a.id}" style="width:100%;text-align:left">
-        <div class="time-badge">${esc(a.time||'--:--')}</div>
-        <div class="appointment-main"><strong>${esc(clientName(a.clientId))}</strong><small>${esc(a.service||'Servizio')} · ${dateIt(a.date)}</small></div>
-        <span class="status-dot"></span>
-      </button>`).join(''):`<div class="empty">Nessun appuntamento in programma.<br><strong>Aggiungi il primo quando vuoi.</strong></div>`;
-  }
-  function sortAppointments(a,b){ return `${a.date}T${a.time||'00:00'}`.localeCompare(`${b.date}T${b.time||'00:00'}`); }
-
-  function renderAgenda(){
-    const q=($('#agendaSearch')?.value||'').toLowerCase();
-    const rows=[...data.appointments].sort(sortAppointments).filter(a=>[clientName(a.clientId),a.service,a.date,a.address,a.notes].join(' ').toLowerCase().includes(q));
-    $('#agendaList').innerHTML=rows.length?rows.map(a=>{
-      const statusText={planned:'Da fare',done:'Completato',cancelled:'Annullato'}[a.status||'planned'];
-      const pillClass=a.status==='done'?'success':a.status==='cancelled'?'danger':'';
-      return `<div class="list-card">
-        <div class="list-card-top"><div><h3>${esc(clientName(a.clientId))}</h3><div class="muted small">${formatDateTime(a)} · ${esc(a.service||'Servizio')}</div></div><span class="pill ${pillClass}">${statusText}</span></div>
-        ${a.address?`<div class="small muted" style="margin-top:8px">📍 ${esc(a.address)}</div>`:''}
-        <div style="margin-top:8px;font-weight:800">${euro(a.price)}</div>
-        ${a.notes?`<div class="small" style="margin-top:8px">${esc(a.notes)}</div>`:''}
-        <div class="card-actions">
-          <button class="mini-btn primary" data-edit-appointment="${a.id}">Modifica</button>
-          ${a.status!=='done'?`<button class="mini-btn" data-complete="${a.id}">Segna completato</button>`:''}
-          ${a.address?`<button class="mini-btn" data-map="${esc(a.address)}">Navigatore</button>`:''}
-          <button class="mini-btn danger" data-delete="appointment:${a.id}">Elimina</button>
-        </div>
-      </div>`}).join(''):`<div class="empty">Nessun appuntamento trovato.</div>`;
-  }
-
-  function renderClients(){
-    const q=($('#clientSearch')?.value||'').toLowerCase();
-    const rows=[...data.clients].sort((a,b)=>a.name.localeCompare(b.name)).filter(c=>[c.name,c.phone,c.address,c.notes,c.hair].join(' ').toLowerCase().includes(q));
-    $('#clientList').innerHTML=rows.length?rows.map(c=>{
-      const appointments=data.appointments.filter(a=>a.clientId===c.id).sort(sortAppointments);
-      const last=appointments.filter(a=>a.status==='done').slice(-1)[0];
-      return `<div class="list-card">
-        <div class="list-card-top"><div><h3>${esc(c.name)}</h3><div class="small muted">${esc(c.phone||'Nessun telefono')}</div></div><span class="pill">${appointments.length} appunt.</span></div>
-        ${c.hair?`<div class="small" style="margin-top:9px"><strong>Capelli:</strong> ${esc(c.hair)}</div>`:''}
-        ${last?`<div class="small muted" style="margin-top:6px">Ultimo trattamento: ${dateIt(last.date)} · ${esc(last.service)}</div>`:''}
-        ${c.notes?`<div class="small" style="margin-top:7px">${esc(c.notes)}</div>`:''}
-        <div class="card-actions">
-          <button class="mini-btn primary" data-edit-client="${c.id}">Apri scheda</button>
-          ${c.phone?`<button class="mini-btn" data-call="${esc(c.phone)}">Chiama</button><button class="mini-btn" data-whatsapp="${esc(c.phone)}">WhatsApp</button>`:''}
-          <button class="mini-btn danger" data-delete="client:${c.id}">Elimina</button>
-        </div>
-      </div>`}).join(''):`<div class="empty">Nessuna cliente salvata.<br><strong>Crea la prima scheda.</strong></div>`;
-  }
-
-  function renderFormulas(){
-    const q=($('#formulaSearch')?.value||'').toLowerCase();
-    const rows=[...data.formulas].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).filter(f=>[clientName(f.clientId),f.title,f.mix,f.oxidant,f.notes].join(' ').toLowerCase().includes(q));
-    $('#formulaList').innerHTML=rows.length?rows.map(f=>`<div class="list-card">
-      <div class="list-card-top"><div><h3>${esc(f.title||'Formula colore')}</h3><div class="small muted">${esc(clientName(f.clientId))} · ${dateIt(f.date)}</div></div><span class="pill">${esc(f.oxidant||'')}</span></div>
-      <div style="margin-top:10px;font-weight:800;white-space:pre-wrap">${esc(f.mix||'')}</div>
-      <div class="small muted" style="margin-top:7px">Rapporto: ${esc(f.ratio||'—')} · Tempo: ${esc(f.time||'—')}</div>
-      ${f.notes?`<div class="small" style="margin-top:8px">${esc(f.notes)}</div>`:''}
-      <div class="card-actions"><button class="mini-btn primary" data-edit-formula="${f.id}">Modifica</button><button class="mini-btn danger" data-delete="formula:${f.id}">Elimina</button></div>
-    </div>`).join(''):`<div class="empty">Nessuna formula colore salvata.</div>`;
-  }
-
-  function renderInventory(){
-    const q=($('#inventorySearch')?.value||'').toLowerCase();
-    const rows=[...data.inventory].sort((a,b)=>a.name.localeCompare(b.name)).filter(i=>[i.name,i.brand,i.category].join(' ').toLowerCase().includes(q));
-    $('#inventoryList').innerHTML=rows.length?rows.map(i=>{
-      const low=Number(i.qty)<=Number(i.min);
-      return `<div class="list-card">
-        <div class="list-card-top"><div><h3>${esc(i.name)}</h3><div class="small muted">${esc(i.brand||'')} ${i.category?'· '+esc(i.category):''}</div></div><span class="pill ${low?'danger':'success'}">${low?'In esaurimento':'Disponibile'}</span></div>
-        <div style="display:flex;justify-content:space-between;align-items:end;margin-top:12px"><div><span class="small muted">Quantità</span><div style="font-size:1.35rem;font-weight:850">${esc(i.qty)} ${esc(i.unit||'pz')}</div></div><div class="small muted">Minimo: ${esc(i.min)} ${esc(i.unit||'pz')}</div></div>
-        <div class="card-actions"><button class="mini-btn" data-stock="${i.id}:-1">− 1</button><button class="mini-btn" data-stock="${i.id}:1">＋ 1</button><button class="mini-btn primary" data-edit-inventory="${i.id}">Modifica</button><button class="mini-btn danger" data-delete="inventory:${i.id}">Elimina</button></div>
-      </div>`}).join(''):`<div class="empty">Il magazzino è vuoto.</div>`;
-  }
-
-  function renderIncome(){
-    const completed=data.appointments.filter(a=>a.status==='done');
-    const month=completed.filter(a=>(a.date||'').startsWith(thisMonth()));
-    const total=month.reduce((s,a)=>s+(Number(a.price)||0),0);
-    $('#monthIncome').textContent=euro(total);
-    $('#completedCount').textContent=month.length;
-    $('#averageTicket').textContent=`Media ${euro(month.length?total/month.length:0)}`;
-    $('#monthProgress').style.width=Math.min(100,total/10)+'%';
-    $('#incomeList').innerHTML=completed.length?[...completed].sort((a,b)=>sortAppointments(b,a)).map(a=>`<div class="list-card">
-      <div class="list-card-top"><div><h3>${esc(clientName(a.clientId))}</h3><div class="small muted">${dateIt(a.date)} · ${esc(a.service)}</div></div><strong>${euro(a.price)}</strong></div>
-    </div>`).join(''):`<div class="empty">Quando completi un appuntamento, l’incasso comparirà qui.</div>`;
-  }
-
-  function renderPhotos(){
-    const q=($('#photoSearch')?.value||'').toLowerCase();
-    const rows=[...data.photos].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).filter(p=>[clientName(p.clientId),p.title,p.notes].join(' ').toLowerCase().includes(q));
-    $('#photoList').innerHTML=rows.length?rows.map(p=>`<div class="list-card">
-      <div class="list-card-top"><div><h3>${esc(p.title||'Prima e dopo')}</h3><div class="small muted">${esc(clientName(p.clientId))} · ${dateIt(p.date)}</div></div></div>
-      <div class="photo-pair"><div class="photo-box">${p.before?`<img src="${p.before}" alt="Prima">`:'Prima'}</div><div class="photo-box">${p.after?`<img src="${p.after}" alt="Dopo">`:'Dopo'}</div></div>
-      ${p.notes?`<div class="small" style="margin-top:9px">${esc(p.notes)}</div>`:''}
-      <div class="card-actions"><button class="mini-btn danger" data-delete="photo:${p.id}">Elimina</button></div>
-    </div>`).join(''):`<div class="empty">Nessun confronto fotografico salvato.</div>`;
-  }
-
-  function renderNotes(){
-    const q=($('#noteSearch')?.value||'').toLowerCase();
-    const rows=[...data.notes].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).filter(n=>[clientName(n.clientId),n.title,n.text].join(' ').toLowerCase().includes(q));
-    $('#noteList').innerHTML=rows.length?rows.map(n=>`<div class="list-card">
-      <div class="list-card-top"><div><h3>${esc(n.title||'Nota trattamento')}</h3><div class="small muted">${esc(clientName(n.clientId))} · ${dateIt(n.date)}</div></div></div>
-      <div style="white-space:pre-wrap;margin-top:10px">${esc(n.text||'')}</div>
-      <div class="card-actions"><button class="mini-btn primary" data-edit-note="${n.id}">Modifica</button><button class="mini-btn danger" data-delete="note:${n.id}">Elimina</button></div>
-    </div>`).join(''):`<div class="empty">Nessuna nota salvata.</div>`;
-  }
-
-  function renderProducts(){
-    const q=($('#productSearch')?.value||'').toLowerCase();
-    const rows=[...data.products].sort((a,b)=>a.name.localeCompare(b.name)).filter(p=>[p.name,p.brand,p.use,p.result,p.notes].join(' ').toLowerCase().includes(q));
-    $('#productList').innerHTML=rows.length?rows.map(p=>`<div class="list-card">
-      <div class="list-card-top"><div><h3>${esc(p.name)}</h3><div class="small muted">${esc(p.brand||'')}</div></div>${p.rating?`<span class="pill">${'★'.repeat(Number(p.rating))}</span>`:''}</div>
-      ${p.use?`<div class="small" style="margin-top:9px"><strong>Uso:</strong> ${esc(p.use)}</div>`:''}
-      ${p.result?`<div class="small" style="margin-top:6px"><strong>Risultato:</strong> ${esc(p.result)}</div>`:''}
-      ${p.notes?`<div class="small muted" style="margin-top:6px">${esc(p.notes)}</div>`:''}
-      <div class="card-actions"><button class="mini-btn primary" data-edit-product="${p.id}">Modifica</button><button class="mini-btn danger" data-delete="product:${p.id}">Elimina</button></div>
-    </div>`).join(''):`<div class="empty">Nessun prodotto preferito salvato.</div>`;
-  }
-
-  function clientOptions(selected=''){
-    return `<option value="">Seleziona cliente</option>`+data.clients.sort((a,b)=>a.name.localeCompare(b.name)).map(c=>`<option value="${c.id}" ${c.id===selected?'selected':''}>${esc(c.name)}</option>`).join('');
-  }
-
-  function openModal(type,id=''){
-    const modal=$('#modal'), title=$('#modalTitle'), body=$('#modalBody');
-    let item;
-    if(type==='appointment'){
-      item=data.appointments.find(x=>x.id===id)||{date:todayISO(),time:'09:00',status:'planned'};
-      title.textContent=id?'Modifica appuntamento':'Nuovo appuntamento';
-      body.innerHTML=`<form id="entityForm" data-type="appointment" data-id="${id}"><div class="form-grid">
-        <div class="field full"><label>Cliente *</label><select name="clientId" required>${clientOptions(item.clientId)}</select></div>
-        <div class="field"><label>Data *</label><input type="date" name="date" value="${esc(item.date||todayISO())}" required></div>
-        <div class="field"><label>Ora *</label><input type="time" name="time" value="${esc(item.time||'09:00')}" required></div>
-        <div class="field full"><label>Servizio *</label><input name="service" value="${esc(item.service||'')}" placeholder="Es. piega, colore, acconciatura" required></div>
-        <div class="field"><label>Prezzo €</label><input type="number" step="0.01" min="0" name="price" value="${esc(item.price||'')}"></div>
-        <div class="field"><label>Stato</label><select name="status"><option value="planned" ${item.status==='planned'?'selected':''}>Da fare</option><option value="done" ${item.status==='done'?'selected':''}>Completato</option><option value="cancelled" ${item.status==='cancelled'?'selected':''}>Annullato</option></select></div>
-        <div class="field full"><label>Indirizzo</label><input name="address" value="${esc(item.address||'')}" placeholder="Indirizzo della cliente"></div>
-        <div class="field full"><label>Note</label><textarea name="notes" placeholder="Cosa portare, richieste, dettagli...">${esc(item.notes||'')}</textarea></div>
-      </div>${formActions()}</form>`;
-    } else if(type==='client'){
-      item=data.clients.find(x=>x.id===id)||{};
-      title.textContent=id?'Scheda cliente':'Nuova cliente';
-      body.innerHTML=`<form id="entityForm" data-type="client" data-id="${id}"><div class="form-grid">
-        <div class="field full"><label>Nome e cognome *</label><input name="name" value="${esc(item.name||'')}" required></div>
-        <div class="field"><label>Telefono</label><input name="phone" value="${esc(item.phone||'')}" inputmode="tel"></div>
-        <div class="field"><label>Data di nascita</label><input type="date" name="birthday" value="${esc(item.birthday||'')}"></div>
-        <div class="field full"><label>Indirizzo</label><input name="address" value="${esc(item.address||'')}"></div>
-        <div class="field full"><label>Tipo e caratteristiche dei capelli</label><input name="hair" value="${esc(item.hair||'')}" placeholder="Es. fini, ricci, decolorati"></div>
-        <div class="field full"><label>Preferenze e prodotti da evitare</label><textarea name="notes">${esc(item.notes||'')}</textarea></div>
-      </div><div class="privacy-note">Conserva solo le informazioni necessarie al servizio e proteggi il telefono con PIN o impronta.</div>${formActions()}</form>`;
-    } else if(type==='formula'){
-      item=data.formulas.find(x=>x.id===id)||{date:todayISO()};
-      title.textContent=id?'Modifica formula':'Nuova formula colore';
-      body.innerHTML=`<form id="entityForm" data-type="formula" data-id="${id}"><div class="form-grid">
-        <div class="field full"><label>Cliente *</label><select name="clientId" required>${clientOptions(item.clientId)}</select></div>
-        <div class="field"><label>Data</label><input type="date" name="date" value="${esc(item.date||todayISO())}"></div>
-        <div class="field"><label>Nome formula</label><input name="title" value="${esc(item.title||'')}" placeholder="Es. Ricrescita castano caldo"></div>
-        <div class="field full"><label>Miscela / codici colore *</label><textarea name="mix" required placeholder="Es. 30 g 6.0 + 30 g 6.3">${esc(item.mix||'')}</textarea></div>
-        <div class="field"><label>Ossidante</label><input name="oxidant" value="${esc(item.oxidant||'')}" placeholder="Es. 20 volumi"></div>
-        <div class="field"><label>Rapporto</label><input name="ratio" value="${esc(item.ratio||'')}" placeholder="Es. 1:1"></div>
-        <div class="field"><label>Tempo di posa</label><input name="time" value="${esc(item.time||'')}" placeholder="Es. 35 minuti"></div>
-        <div class="field full"><label>Risultato e note</label><textarea name="notes">${esc(item.notes||'')}</textarea></div>
-      </div>${formActions()}</form>`;
-    } else if(type==='inventory'){
-      item=data.inventory.find(x=>x.id===id)||{qty:1,min:1,unit:'pz'};
-      title.textContent=id?'Modifica prodotto':'Aggiungi al magazzino';
-      body.innerHTML=`<form id="entityForm" data-type="inventory" data-id="${id}"><div class="form-grid">
-        <div class="field full"><label>Nome prodotto *</label><input name="name" value="${esc(item.name||'')}" required></div>
-        <div class="field"><label>Marca</label><input name="brand" value="${esc(item.brand||'')}"></div>
-        <div class="field"><label>Categoria</label><input name="category" value="${esc(item.category||'')}" placeholder="Tinta, ossigeno, shampoo..."></div>
-        <div class="field"><label>Quantità *</label><input type="number" min="0" step="0.1" name="qty" value="${esc(item.qty)}" required></div>
-        <div class="field"><label>Unità</label><select name="unit"><option ${item.unit==='pz'?'selected':''}>pz</option><option ${item.unit==='ml'?'selected':''}>ml</option><option ${item.unit==='g'?'selected':''}>g</option><option ${item.unit==='tubi'?'selected':''}>tubi</option></select></div>
-        <div class="field"><label>Soglia minima</label><input type="number" min="0" step="0.1" name="min" value="${esc(item.min)}"></div>
-        <div class="field"><label>Costo unitario €</label><input type="number" min="0" step="0.01" name="cost" value="${esc(item.cost||'')}"></div>
-      </div>${formActions()}</form>`;
-    } else if(type==='photo'){
-      item={date:todayISO()}; title.textContent='Nuovo prima e dopo';
-      body.innerHTML=`<form id="entityForm" data-type="photo"><div class="form-grid">
-        <div class="field full"><label>Cliente *</label><select name="clientId" required>${clientOptions()}</select></div>
-        <div class="field"><label>Data</label><input type="date" name="date" value="${todayISO()}"></div>
-        <div class="field"><label>Titolo</label><input name="title" placeholder="Es. Colore e piega"></div>
-        <div class="field full"><label>Fotografie</label><div class="photo-pair"><label class="photo-box" id="beforePreview">Foto prima<input type="file" id="beforeFile" accept="image/*" capture="environment"></label><label class="photo-box" id="afterPreview">Foto dopo<input type="file" id="afterFile" accept="image/*" capture="environment"></label></div></div>
-        <div class="field full"><label>Note</label><textarea name="notes"></textarea></div>
-      </div>${formActions()}</form>`;
-      setTimeout(()=>setupPhotoInputs(),0);
-    } else if(type==='note'){
-      item=data.notes.find(x=>x.id===id)||{date:todayISO()}; title.textContent=id?'Modifica nota':'Nuova nota trattamento';
-      body.innerHTML=`<form id="entityForm" data-type="note" data-id="${id}"><div class="form-grid">
-        <div class="field full"><label>Cliente *</label><select name="clientId" required>${clientOptions(item.clientId)}</select></div>
-        <div class="field"><label>Data</label><input type="date" name="date" value="${esc(item.date||todayISO())}"></div>
-        <div class="field"><label>Titolo</label><input name="title" value="${esc(item.title||'')}"></div>
-        <div class="field full"><label>Nota *</label><textarea name="text" required>${esc(item.text||'')}</textarea></div>
-      </div>${formActions()}</form>`;
-    } else if(type==='product'){
-      item=data.products.find(x=>x.id===id)||{}; title.textContent=id?'Modifica prodotto':'Nuovo prodotto preferito';
-      body.innerHTML=`<form id="entityForm" data-type="product" data-id="${id}"><div class="form-grid">
-        <div class="field full"><label>Nome prodotto *</label><input name="name" value="${esc(item.name||'')}" required></div>
-        <div class="field"><label>Marca</label><input name="brand" value="${esc(item.brand||'')}"></div>
-        <div class="field"><label>Valutazione</label><select name="rating"><option value="">—</option>${[1,2,3,4,5].map(n=>`<option value="${n}" ${Number(item.rating)===n?'selected':''}>${n} stelle</option>`).join('')}</select></div>
-        <div class="field full"><label>Quando usarlo</label><input name="use" value="${esc(item.use||'')}"></div>
-        <div class="field full"><label>Risultato</label><input name="result" value="${esc(item.result||'')}"></div>
-        <div class="field full"><label>Note</label><textarea name="notes">${esc(item.notes||'')}</textarea></div>
-      </div>${formActions()}</form>`;
-    }
-    modal.classList.add('open');
-  }
-  function formActions(){ return `<div class="form-actions"><button type="button" class="cancel-btn" id="cancelForm">Annulla</button><button class="save-btn" type="submit">Salva</button></div>`; }
-  function closeModal(){ $('#modal').classList.remove('open'); }
-
-  let photoBefore='',photoAfter='';
-  function setupPhotoInputs(){
-    photoBefore='';photoAfter='';
-    $('#beforeFile')?.addEventListener('change',e=>readImage(e.target.files[0],img=>{photoBefore=img;$('#beforePreview').innerHTML=`<img src="${img}" alt="Prima"><input type="file" id="beforeFile" accept="image/*" capture="environment">`;setupPhotoInputsPreserve();}));
-    $('#afterFile')?.addEventListener('change',e=>readImage(e.target.files[0],img=>{photoAfter=img;$('#afterPreview').innerHTML=`<img src="${img}" alt="Dopo"><input type="file" id="afterFile" accept="image/*" capture="environment">`;setupPhotoInputsPreserve();}));
-  }
-  function setupPhotoInputsPreserve(){
-    $('#beforeFile')?.addEventListener('change',e=>readImage(e.target.files[0],img=>{photoBefore=img;$('#beforePreview').querySelector('img')?.setAttribute('src',img);}));
-    $('#afterFile')?.addEventListener('change',e=>readImage(e.target.files[0],img=>{photoAfter=img;$('#afterPreview').querySelector('img')?.setAttribute('src',img);}));
-  }
-  function readImage(file,cb){
-    if(!file)return;
-    const reader=new FileReader(); reader.onload=()=>compressImage(reader.result,cb); reader.readAsDataURL(file);
-  }
-  function compressImage(src,cb){
-    const img=new Image(); img.onload=()=>{const max=900,scale=Math.min(1,max/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*scale);c.height=Math.round(img.height*scale);c.getContext('2d').drawImage(img,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.76));}; img.src=src;
-  }
-
-  document.addEventListener('submit',e=>{
-    if(e.target.id!=='entityForm')return;
-    e.preventDefault();
-    const f=e.target, type=f.dataset.type, id=f.dataset.id, fd=new FormData(f), obj=Object.fromEntries(fd.entries());
-    const map={appointment:'appointments',client:'clients',formula:'formulas',inventory:'inventory',note:'notes',product:'products'};
-    if(type==='photo'){
-      obj.id=uid(); obj.before=photoBefore; obj.after=photoAfter;
-      if(!obj.before&&!obj.after){toast('Aggiungi almeno una fotografia.');return;}
-      data.photos.push(obj);
-    } else {
-      const arr=data[map[type]];
-      if(id){ const idx=arr.findIndex(x=>x.id===id); obj.id=id; arr[idx]={...arr[idx],...obj}; }
-      else { obj.id=uid(); arr.push(obj); }
-      if(type==='client' && !id && activePage==='home') setTimeout(()=>go('clients'),0);
-    }
-    saveData(); closeModal(); toast('Salvato correttamente.');
-  });
-
-  document.addEventListener('click',e=>{
-    const goBtn=e.target.closest('[data-go]'); if(goBtn){go(goBtn.dataset.go);return;}
-    const openBtn=e.target.closest('[data-open]'); if(openBtn){openModal(openBtn.dataset.open);return;}
-    if(e.target.id==='closeModal'||e.target.id==='cancelForm'||e.target.id==='modal'){closeModal();return;}
-    const editA=e.target.closest('[data-edit-appointment]'); if(editA){openModal('appointment',editA.dataset.editAppointment);return;}
-    const editC=e.target.closest('[data-edit-client]'); if(editC){openModal('client',editC.dataset.editClient);return;}
-    const editF=e.target.closest('[data-edit-formula]'); if(editF){openModal('formula',editF.dataset.editFormula);return;}
-    const editI=e.target.closest('[data-edit-inventory]'); if(editI){openModal('inventory',editI.dataset.editInventory);return;}
-    const editN=e.target.closest('[data-edit-note]'); if(editN){openModal('note',editN.dataset.editNote);return;}
-    const editP=e.target.closest('[data-edit-product]'); if(editP){openModal('product',editP.dataset.editProduct);return;}
-    const del=e.target.closest('[data-delete]'); if(del){
-      const [type,id]=del.dataset.delete.split(':');
-      if(!confirm('Vuoi davvero eliminare questo elemento?'))return;
-      const map={appointment:'appointments',client:'clients',formula:'formulas',inventory:'inventory',photo:'photos',note:'notes',product:'products'};
-      if(type==='client'){
-        const used=data.appointments.some(a=>a.clientId===id)||data.formulas.some(f=>f.clientId===id)||data.notes.some(n=>n.clientId===id)||data.photos.some(p=>p.clientId===id);
-        if(used && !confirm('Questa cliente ha uno storico collegato. Eliminare comunque la scheda?'))return;
-      }
-      data[map[type]]=data[map[type]].filter(x=>x.id!==id);saveData();toast('Elemento eliminato.');return;
-    }
-    const complete=e.target.closest('[data-complete]'); if(complete){const a=data.appointments.find(x=>x.id===complete.dataset.complete);if(a){a.status='done';saveData();toast('Appuntamento completato.');}return;}
-    const stock=e.target.closest('[data-stock]'); if(stock){const [id,delta]=stock.dataset.stock.split(':');const i=data.inventory.find(x=>x.id===id);if(i){i.qty=Math.max(0,Number(i.qty)+Number(delta));saveData();}return;}
-    const call=e.target.closest('[data-call]'); if(call){location.href='tel:'+call.dataset.call.replace(/\s/g,'');return;}
-    const wa=e.target.closest('[data-whatsapp]'); if(wa){window.open('https://wa.me/'+wa.dataset.whatsapp.replace(/\D/g,''),'_blank');return;}
-    const map=e.target.closest('[data-map]'); if(map){window.open('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(map.dataset.map),'_blank');return;}
-  });
-
-  ['agendaSearch','clientSearch','formulaSearch','inventorySearch','photoSearch','noteSearch','productSearch'].forEach(id=>$('#'+id)?.addEventListener('input',renderAll));
-  $('#quickSearch').addEventListener('click',()=>{go('clients');setTimeout(()=>$('#clientSearch').focus(),250);});
-
-  $('#exportBackup').addEventListener('click',()=>{
-    const blob=new Blob([JSON.stringify({app:'Malodi Hair',version:1,exportedAt:new Date().toISOString(),data},null,2)],{type:'application/json'});
-    downloadBlob(blob,`malodi-hair-backup-${todayISO()}.json`);toast('Backup scaricato.');
-  });
-  $('#importBackup').addEventListener('change',e=>{
-    const file=e.target.files[0];if(!file)return;
-    const r=new FileReader();r.onload=()=>{try{const parsed=JSON.parse(r.result);const incoming=parsed.data||parsed;if(!incoming.clients||!incoming.appointments)throw new Error();if(confirm('Il backup sostituirà i dati attuali. Continuare?')){data={...emptyData(),...incoming};saveData();toast('Backup ripristinato.');}}catch(err){alert('Il file non sembra un backup valido di Malodi Hair.');}};r.readAsText(file);e.target.value='';
-  });
-  $('#exportClientsCsv').addEventListener('click',()=>{
-    const rows=[['Nome','Telefono','Indirizzo','Capelli','Note'],...data.clients.map(c=>[c.name,c.phone,c.address,c.hair,c.notes])];
-    const csv='\uFEFF'+rows.map(r=>r.map(v=>'"'+String(v||'').replace(/"/g,'""')+'"').join(';')).join('\n');
-    downloadBlob(new Blob([csv],{type:'text/csv;charset=utf-8'}),`malodi-hair-clienti-${todayISO()}.csv`);toast('Elenco clienti esportato.');
-  });
-  $('#resetData').addEventListener('click',()=>{
-    if(confirm('Questa operazione cancella tutto. Hai già creato un backup?')&&confirm('Ultima conferma: cancellare tutti i dati di Malodi Hair?')){data=emptyData();localStorage.removeItem(KEY);renderAll();toast('Dati cancellati.');}
-  });
-  function downloadBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
-
-  renderAll();
-})();
+'use strict';
+const KEY='agenda-maria-v1';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const esc=(v='')=>String(v).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const euro=n=>new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR'}).format(n/100);
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const todayISO=()=>iso(new Date());
+const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);
+const sum=(list,fn)=>list.reduce((s,j)=>s+fn(j),0);
+const due=j=>Math.max(0,j.price-j.received);
+const sort=(a,b)=>(a.date+'T'+a.time).localeCompare(b.date+'T'+b.time);
+const fmtDate=d=>new Intl.DateTimeFormat('it-IT',{weekday:'long',day:'numeric',month:'long'}).format(new Date(d+'T12:00:00'));
+const fmtShort=d=>new Intl.DateTimeFormat('it-IT',{day:'numeric',month:'short',year:'numeric'}).format(new Date(d+'T12:00:00'));
+let real=[],demo=false,jobs=[],editId=null,selected=todayISO(),month=selected.slice(0,7);
+let storageOK=true;
+try{const raw=localStorage.getItem(KEY);if(raw){const parsed=JSON.parse(raw);if(!Array.isArray(parsed)||!parsed.every(validJob))throw Error('invalid');real=parsed;}}catch(e){storageOK=false;}
+jobs=real;
+function validJob(j){return j&&typeof j.id==='string'&&typeof j.person==='string'&&j.person.trim()&&j.person.length<=100&&typeof j.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(j.date)&&!isNaN(Date.parse(j.date+'T12:00:00'))&&typeof j.time==='string'&&(!j.time||/^\d{2}:\d{2}$/.test(j.time))&&Number.isSafeInteger(j.price)&&j.price>=0&&j.price<=99999900&&Number.isSafeInteger(j.received)&&j.received>=0&&j.received<=j.price&&['planned','done'].includes(j.status)&&typeof j.notes==='string';}
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),3500);}
+function commit(next){if(!demo){if(!storageOK){alert('Archivio locale non accessibile. Nessun dato è stato sovrascritto.');return false;}try{localStorage.setItem(KEY,JSON.stringify(next));}catch(e){alert('Impossibile salvare. I dati precedenti sono stati conservati.');return false;}real=next;}jobs=next;renderAll();return true;}
+function go(page){$$('.page').forEach(p=>p.classList.toggle('active',p.id===page));$$('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.go===page));window.scrollTo(0,0);renderAll();}
+function empty(msg){return '<div class="empty">'+esc(msg)+'</div>';}
+function card(j){const remaining=due(j),paid=remaining===0,partial=j.received>0&&remaining>0;
+return '<article class="list-card"><div class="list-card-top"><div><h3>'+esc(j.person)+'</h3><div class="small muted">'+esc(fmtShort(j.date))+(j.time?' · '+esc(j.time):'')+'</div></div><div class="amount">'+euro(j.price)+'</div></div><div class="statusline"><span class="pill '+(j.status==='done'?'success':'warning')+'">'+(j.status==='done'?'Lavoro svolto':'Programmato')+'</span></div>'+(j.notes?'<div class="small muted">'+esc(j.notes)+'</div>':'')+(partial?'<div class="statusline">Ricevuti '+euro(j.received)+' · <span class="due">Restano '+euro(remaining)+'</span></div>':'')+'<div class="card-actions"><button class="pay '+(paid?'green':'red')+'" data-action="pay" data-id="'+esc(j.id)+'" '+(j.price===0?'disabled':'')+'>'+(paid?'✓ Pagato':partial?'Da pagare · '+euro(remaining):'Da pagare')+'</button></div><div class="card-actions">'+(j.status==='planned'?'<button class="mini-btn primary" data-action="done" data-id="'+esc(j.id)+'">Segna svolto</button>':'')+'<button class="mini-btn" data-action="edit" data-id="'+esc(j.id)+'">Modifica</button><button class="mini-btn danger" data-action="delete" data-id="'+esc(j.id)+'">Elimina</button></div></article>';}
+function renderAll(){
+ const monthly=jobs.filter(j=>j.date.startsWith(month)),done=monthly.filter(j=>j.status==='done'),debts=jobs.filter(j=>j.status==='done'&&due(j)>0).sort(sort);
+ $('#paidMonth').textContent=euro(sum(monthly,j=>j.received));$('#dueMonth').textContent=euro(sum(done,due));$('#paidAll').textContent=euro(sum(jobs,j=>j.received));$('#earnedMonth').textContent=euro(sum(done,j=>j.price));
+ $('#debtTotal').textContent=euro(sum(debts,due));$('#debtCount').textContent=debts.length+' lavori · '+new Set(debts.map(j=>j.person.trim().toLocaleLowerCase('it'))).size+' persone';$('#debtNav').textContent='Da incassare'+(debts.length?' ('+debts.length+')':'');
+ const groups=new Map();debts.forEach(j=>{const key=j.person.trim().toLocaleLowerCase('it');if(!groups.has(key))groups.set(key,[]);groups.get(key).push(j);});$('#debtList').innerHTML=debts.length?Array.from(groups.values()).map(g=>'<div class="group-title">'+esc(g[0].person)+' · '+euro(sum(g,due))+' da ricevere</div>'+g.map(card).join('')).join(''):empty('Nessun pagamento in sospeso.');
+ const [y,m]=month.split('-').map(Number),first=new Date(y,m-1,1),offset=(first.getDay()+6)%7,days=new Date(y,m,0).getDate();
+ $('#monthTitle').textContent=new Intl.DateTimeFormat('it-IT',{month:'long',year:'numeric'}).format(first);
+ let h=['L','M','M','G','V','S','D'].map(d=>'<div class="weekday">'+d+'</div>').join('');h+='<div></div>'.repeat(offset);
+ for(let d=1;d<=days;d++){const dt=month+'-'+pad(d),rows=monthly.filter(j=>j.date===dt);const dots=[rows.some(j=>due(j)===0)?'<span class="dot paid"></span>':'',rows.some(j=>j.status==='done'&&due(j)>0)?'<span class="dot"></span>':'',rows.some(j=>j.status==='planned'&&due(j)>0)?'<span class="dot planned"></span>':''].join('');h+='<button class="day '+(dt===selected?'selected ':'')+(dt===todayISO()?'today':'')+'" data-day="'+dt+'" aria-pressed="'+(dt===selected)+'" aria-label="'+esc(fmtDate(dt)+', '+rows.length+' lavori')+'">'+d+'<span class="dotrow">'+dots+'</span></button>';}
+ $('#calendarDays').innerHTML=h;$('#selectedTitle').textContent=fmtDate(selected);
+ const daily=monthly.filter(j=>j.date===selected).sort(sort);$('#dayList').innerHTML=daily.length?daily.map(card).join(''):empty('Nessun lavoro in questa giornata.');
+ const other=monthly.filter(j=>j.date!==selected).sort(sort);$('#monthList').innerHTML=other.length?other.map(card).join(''):empty('Nessun altro appuntamento nel mese.');
+ $('#demoBanner').hidden=!demo;$('#demoToggle').textContent=demo?'Esci demo':'Prova demo';$('#exportBackup').disabled=demo;$('#importBackup').disabled=demo;
+}
+function changeMonth(delta){const [y,m]=month.split('-').map(Number);const d=new Date(y,m-1+delta,1);month=iso(d).slice(0,7);selected=month+'-01';renderAll();}
+function openForm(j){editId=j?.id||null;$('#modalTitle').textContent=j?'Modifica lavoro':'Nuovo lavoro';$('#person').value=j?.person||'';$('#date').value=j?.date||selected;$('#time').value=j?.time||'';$('#price').value=j?String(j.price/100):'';$('#received').value=j?String(j.received/100):'0';$('#workStatus').value=j?.status||'planned';$('#notes').value=j?.notes||'';$('#people').innerHTML=[...new Set(jobs.map(x=>x.person))].map(x=>'<option value="'+esc(x)+'"></option>').join('');$('#modal').classList.add('open');$('#person').focus();}
+function closeForm(){$('#modal').classList.remove('open');editId=null;}
+$('#jobForm').addEventListener('submit',e=>{e.preventDefault();const p=Math.round(Number($('#price').value)*100),r=Math.round(Number($('#received').value)*100);const j={id:editId||uid(),person:$('#person').value.trim(),date:$('#date').value,time:$('#time').value,price:p,received:r,status:$('#workStatus').value,notes:$('#notes').value.trim()};if(!validJob(j)){alert('Controlla i dati: la somma ricevuta non può superare il compenso totale.');return;}const next=editId?jobs.map(x=>x.id===editId?j:x):[...jobs,j];if(commit(next)){selected=j.date;month=j.date.slice(0,7);closeForm();renderAll();toast('Lavoro salvato');}});
+function setDemo(on){demo=on;selected=todayISO();month=selected.slice(0,7);if(on){const t=new Date(),date=n=>iso(new Date(t.getFullYear(),t.getMonth(),t.getDate()+n));jobs=[{id:'demo1',person:'Anna (esempio)',date:date(0),time:'08:30',price:4500,received:4500,status:'done',notes:''},{id:'demo2',person:'Laura (esempio)',date:date(0),time:'14:00',price:6000,received:0,status:'done',notes:''},{id:'demo3',person:'Anna (esempio)',date:date(2),time:'09:00',price:4500,received:0,status:'planned',notes:''},{id:'demo4',person:'Paola (esempio)',date:date(0),time:'11:00',price:5000,received:2000,status:'done',notes:''}];}else{jobs=real;}go('home');}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.go){go(b.dataset.go);return;}if(b.dataset.day){selected=b.dataset.day;renderAll();return;}const j=jobs.find(x=>x.id===b.dataset.id);if(!j)return;
+ if(b.dataset.action==='edit'){openForm(j);return;}
+ if(b.dataset.action==='delete'){if(confirm('Eliminare il lavoro di '+j.person+'?')&&commit(jobs.filter(x=>x.id!==j.id)))toast('Lavoro eliminato');return;}
+ if(b.dataset.action==='done'){if(commit(jobs.map(x=>x.id===j.id?{...x,status:'done'}:x)))toast('Lavoro segnato come svolto');return;}
+ if(b.dataset.action==='pay'){if(j.price===0)return;if(due(j)===0){if(!confirm('Azzerare il pagamento registrato per '+j.person+'?'))return;if(commit(jobs.map(x=>x.id===j.id?{...x,received:0}:x)))toast('Pagamento annullato');}else{if(!confirm('Confermi di aver ricevuto '+euro(due(j))+' da '+j.person+'?'))return;if(commit(jobs.map(x=>x.id===j.id?{...x,received:x.price}:x)))toast('Pagamento registrato');}}
+});
+$('#newJob').onclick=()=>openForm();$('#prev').onclick=()=>changeMonth(-1);$('#next').onclick=()=>changeMonth(1);$('#today').onclick=()=>{selected=todayISO();month=selected.slice(0,7);renderAll();};$('#close').onclick=closeForm;$('#cancel').onclick=closeForm;$('#modal').addEventListener('click',e=>{if(e.target===$('#modal'))closeForm();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeForm();});$('#demoToggle').onclick=()=>setDemo(!demo);$('#leaveDemo').onclick=()=>setDemo(false);
+$('#exportBackup').onclick=()=>{if(demo)return;const url=URL.createObjectURL(new Blob([JSON.stringify({app:'Agenda Maria',version:1,jobs:real},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='agenda-maria-'+todayISO()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+$('#importBackup').onchange=async e=>{const file=e.target.files[0];e.target.value='';if(!file||demo)return;try{const x=JSON.parse(await file.text());if(x.app!=='Agenda Maria'||x.version!==1||!Array.isArray(x.jobs)||!x.jobs.every(validJob)||new Set(x.jobs.map(j=>j.id)).size!==x.jobs.length)throw Error();if(confirm('Il backup sostituirà i dati reali attuali. Continuare?')&&commit(x.jobs))toast('Backup ripristinato');}catch(err){alert('Backup non valido. Nessun dato è stato modificato.');}};
+if(new URLSearchParams(location.search).get('demo')==='1')setDemo(true);else renderAll();
+if(!storageOK&&!demo)alert('Impossibile leggere l’archivio locale: il salvataggio è disattivato per proteggere i dati.');
 </script>
-</body>
-</html>
+</body></html>
