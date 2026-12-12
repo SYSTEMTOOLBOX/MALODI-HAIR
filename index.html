@@ -172,13 +172,13 @@ html,body{background:#edf4ef}.app-shell{max-width:640px;padding-bottom:90px;box-
 <h2 class="recordtitle">Lavori e arretrati</h2><div id="clientRecords" class="appointment-list"></div>
 </main></section>
 <section id="debts" class="page"><div class="page-header"><h1>Da incassare</h1><p>Persone che devono ancora pagare.</p></div><main class="main"><div class="stat-card"><div class="small muted">Totale arretrati e lavori da pagare</div><div id="debtTotal" class="total-debt">0 €</div><div id="debtCount" class="hint"></div></div><div id="debtList" class="appointment-list" style="margin-top:16px"></div><h2 class="recordtitle">Lavori passati senza importo</h2><div id="unrecordedList" class="appointment-list"></div></main></section>
-<section id="settings" class="page"><div class="page-header"><h1>Altro</h1><p>Backup e privacy.</p></div><div class="settings-grid"><div class="settings-card"><h3>Promemoria appuntamenti</h3><p>Tre ore dopo l’orario di inizio, se il compenso non è registrato. I promemoria compaiono nell’agenda anche se la riapri più tardi.</p><button class="mini-btn primary" id="enableReminders">Attiva notifiche sul telefono</button><p class="small muted" id="reminderStatus">Le notifiche del telefono richiedono che l’app sia in esecuzione. Non sono garantite a schermo spento o con il browser chiuso.</p></div><div class="settings-card"><h3>Backup dei dati</h3><p>Salva una copia prima di cambiare telefono o cancellare i dati del browser.</p><div class="settings-actions"><button class="mini-btn primary" id="exportBackup">Scarica backup</button><label class="file-label">Ripristina backup<input type="file" id="importBackup" accept=".json,application/json"></label></div></div><div class="settings-card"><h3>Privacy</h3><p>I dati restano nel browser di questo telefono, non sono inviati a GitHub e non sono sincronizzati tra telefoni. Non sono cifrati dall'app: usa il blocco schermo e conserva i backup in privato.</p><p>Dal menu del browser puoi aggiungere Agenda Maria alla schermata Home.</p></div></div></section>
+<section id="settings" class="page"><div class="page-header"><h1>Altro</h1><p>Backup e privacy.</p></div><div class="settings-grid"><div class="settings-card"><h3>Promemoria appuntamenti</h3><p>Tre ore dopo l’orario di inizio, se il compenso non è registrato. I promemoria compaiono nell’agenda anche se la riapri più tardi.</p><button class="mini-btn primary" id="enableReminders">Attiva notifiche sul telefono</button><p class="small muted" id="reminderStatus">Le notifiche del telefono richiedono che l’app sia in esecuzione. Non sono garantite a schermo spento o con il browser chiuso.</p></div><div class="settings-card"><h3>Backup automatici giornalieri</h3><p>Una copia locale al giorno, aggiornata quando salvi. Le ultime 14 giornate sono conservate nello stesso browser: scaricane una per proteggerla anche dalla perdita del telefono.</p><div class="field"><label>Copie disponibili</label><select id="dailyBackupList" aria-label="Copie di backup giornaliere"></select></div><div class="settings-actions"><button class="mini-btn primary" id="downloadDaily">Scarica copia selezionata</button></div><p id="dailyBackupStatus" class="small muted" role="status"></p></div><div class="settings-card"><h3>Backup dei dati</h3><p>Salva una copia prima di cambiare telefono o cancellare i dati del browser.</p><div class="settings-actions"><button class="mini-btn primary" id="exportBackup">Scarica backup</button><label class="file-label">Ripristina backup<input type="file" id="importBackup" accept=".json,application/json"></label></div></div><div class="settings-card"><h3>Privacy</h3><p>I dati restano nel browser di questo telefono, non sono inviati a GitHub e non sono sincronizzati tra telefoni. Non sono cifrati dall'app: usa il blocco schermo e conserva i backup in privato.</p><p>Dal menu del browser puoi aggiungere Agenda Maria alla schermata Home.</p></div></div></section>
 <nav class="bottom-nav"><button class="nav-btn active" data-go="home"><span class="nav-icon">▦</span>Calendario</button><button class="nav-btn" data-go="clients"><span class="nav-icon">♙</span>Clienti</button><button class="nav-btn" data-go="debts"><span class="nav-icon" style="color:#a92b36">€</span><span id="debtNav">Da incassare</span></button><button class="nav-btn" data-go="settings"><span class="nav-icon">⚙</span>Altro</button></nav>
 </div>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-panel"><div class="modal-handle"></div><div class="modal-head"><h2 id="modalTitle"></h2><button class="close-btn" id="close" type="button" aria-label="Chiudi">×</button></div><form id="dialogForm"></form></div></div><div id="toast" class="toast" role="status"></div>
 <script>
 'use strict';
-const KEY='agenda-maria-v2', OLD='agenda-maria-v1';
+const KEY='agenda-maria-v2', OLD='agenda-maria-v1', DAILY_PREFIX='agenda-maria-daily-v1:';
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
 const esc=(v='')=>String(v).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const euro=n=>new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR'}).format(n/100);
@@ -196,7 +196,7 @@ let real=emptyData(),demo=false,data=real,storageOK=true,migrated=false,selected
 try{const raw=localStorage.getItem(KEY);if(raw){real=JSON.parse(raw);if(!validData(real))throw Error('invalid');}else{const old=localStorage.getItem(OLD);if(old){real=migrate(JSON.parse(old));localStorage.setItem(KEY,JSON.stringify(real));migrated=true;}}}catch(e){storageOK=false;real=emptyData();}data=real;
 const client=id=>data.clients.find(c=>c.id===id), records=id=>data.jobs.filter(j=>j.clientId===id),clientDue=id=>sum(records(id),due),clientPaid=id=>sum(records(id),paid),unrecorded=j=>j.kind==='job'&&j.price===null&&j.date<=todayISO();
 function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),3000);}
-function commit(next){if(!validData(next)){alert('Controlla i dati inseriti.');return false;}if(!demo){if(!storageOK){alert('Archivio locale non accessibile. Nessun dato sovrascritto.');return false;}try{localStorage.setItem(KEY,JSON.stringify(next));}catch(e){alert('Impossibile salvare. I dati precedenti sono stati conservati.');return false;}real=next;}data=next;renderAll();return true;}
+function commit(next){if(!validData(next)){alert('Controlla i dati inseriti.');return false;}if(!demo){if(!storageOK){alert('Archivio locale non accessibile. Nessun dato sovrascritto.');return false;}try{localStorage.setItem(KEY,JSON.stringify(next));}catch(e){alert('Impossibile salvare. I dati precedenti sono stati conservati.');return false;}real=next;}data=next;if(!demo)dailyBackup();renderAll();return true;}
 function replaceJob(j){return commit({...data,jobs:data.jobs.map(x=>x.id===j.id?j:x)});}
 function go(page){if(page==='client'&&!client(currentClient))page='clients';$$('.page').forEach(p=>p.classList.toggle('active',p.id===page));$$('.nav-btn').forEach(b=>b.classList.toggle('active',b.dataset.go===(page==='client'?'clients':page)));window.scrollTo(0,0);renderAll();}
 function openClient(id){currentClient=id;go('client');}
@@ -233,6 +233,33 @@ function reminderForm(j){
  $('#rAmount').oninput=()=>{$('#rHours').value='';};
  $('#rPaid').onchange=()=>{const v=$('#rPaid').value;$('#rPartBox').hidden=v!=='part';$('#rDateBox').hidden=v==='no';};
 }
+function dailyKeys(){
+ const keys=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith(DAILY_PREFIX)&&validDate(k.slice(DAILY_PREFIX.length)))keys.push(k);}
+ return keys.sort().reverse();
+}
+let dailyError='';
+function dailyBackup(){
+ if(demo||!storageOK)return;
+ if(!real.clients.length&&!real.jobs.length)return;
+ try{
+ const key=DAILY_PREFIX+todayISO();
+ const contents=JSON.stringify({app:'Agenda Maria',version:2,data:real});
+ if(localStorage.getItem(key)!==contents)localStorage.setItem(key,contents);
+ for(const old of dailyKeys().slice(14))localStorage.removeItem(old);
+ dailyError='';
+ }catch(e){dailyError='Copia locale non aggiornata: spazio insufficiente o archivio non disponibile. Scarica subito un backup manuale.';}
+}
+function dailyStatus(){
+ const select=$('#dailyBackupList'),previous=select.value;
+ try{const keys=demo?[]:dailyKeys();select.innerHTML=keys.map(k=>'<option value="'+esc(k)+'">'+esc(fmtShort(k.slice(DAILY_PREFIX.length)))+'</option>').join('');
+ if(keys.includes(previous))select.value=previous;
+ select.disabled=!keys.length;$('#downloadDaily').disabled=!keys.length;
+ $('#dailyBackupStatus').textContent=demo?'Backup non disponibili in demo.':dailyError||(keys.length?'Ultima copia locale: '+fmtShort(keys[0].slice(DAILY_PREFIX.length)):'Nessuna copia locale disponibile.');
+ }catch(e){select.disabled=true;$('#downloadDaily').disabled=true;$('#dailyBackupStatus').textContent='Archivio delle copie non accessibile.';}
+}
+function downloadSnapshot(raw,date){
+ const url=URL.createObjectURL(new Blob([raw],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='agenda-maria-'+date+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
 function renderAll(){
  const monthly=data.jobs.filter(j=>j.kind==='job'&&j.date.startsWith(month)),total=sum(data.jobs,due),debtClients=data.clients.filter(c=>clientDue(c.id)>0).sort((a,b)=>a.name.localeCompare(b.name,'it'));
  $('#paidMonth').textContent=euro(sum(data.jobs,j=>sum(j.payments.filter(p=>p.date.startsWith(month)),p=>p.amount)));$('#paidAll').textContent=euro(sum(data.jobs,paid));$('#dueAll').textContent=euro(total);$('#debtTotal').textContent=euro(total);$('#debtCount').textContent=debtClients.length+' persone';$('#debtNav').textContent='Da incassare'+(debtClients.length?' ('+debtClients.length+')':'');
@@ -244,7 +271,7 @@ function renderAll(){
  $('#calendarDays').innerHTML=h;$('#selectedTitle').textContent=showMonth?'Appuntamenti di '+new Intl.DateTimeFormat('it-IT',{month:'long',year:'numeric'}).format(first):fmtDate(selected);$('#monthToggle').textContent=showMonth?'Mostra solo il giorno selezionato':'Tutti gli appuntamenti del mese';$('#monthToggle').setAttribute('aria-pressed',String(showMonth));const visibleJobs=(showMonth?monthly:monthly.filter(j=>j.date===selected)).sort(sort);$('#dayList').innerHTML=visibleJobs.length?visibleJobs.map(scheduleCard).join(''):empty(showMonth?'Nessun appuntamento in questo mese.':'Nessun appuntamento in questa giornata.');
  const q=norm($('#search').value),visible=data.clients.filter(c=>norm(c.name).includes(q)).sort((a,b)=>a.name.localeCompare(b.name,'it'));$('#clientList').innerHTML=visible.length?visible.map(c=>clientButton(c)).join(''):empty('Nessun cliente trovato.');
  const c=client(currentClient);if(c){const rows=records(c.id).sort((a,b)=>sort(b,a)),missingCount=rows.filter(unrecorded).length;$('#clientName').textContent=c.name;$('#inpsClient').checked=!!c.inps;$('#clientPaid').textContent=euro(clientPaid(c.id));$('#clientDue').textContent=euro(clientDue(c.id));$('#clientNotice').innerHTML=missingCount?'<div class="notice">'+missingCount+' lavori passati senza compenso registrato: non inclusi nel saldo.</div>':'';$('#newPayment').disabled=clientDue(c.id)===0;$('#clientRecords').innerHTML=rows.length?rows.map(recordCard).join(''):empty('Nessun lavoro o arretrato registrato.');}
- renderReminders();
+ renderReminders();dailyStatus();
  $('#demoBanner').hidden=!demo;$('#demoToggle').textContent=demo?'Esci demo':'Prova demo';$('#exportBackup').disabled=demo;$('#importBackup').disabled=demo;
 }
 function changeMonth(delta){const [y,m]=month.split('-').map(Number);month=iso(new Date(y,m-1+delta,1)).slice(0,7);selected=month+'-01';renderAll();}
@@ -302,8 +329,9 @@ $('#inpsClient').onchange=()=>{const c=client(currentClient);if(c&&!commit({...d
 $('#newJob').onclick=()=>scheduleForm();$('#newClient').onclick=()=>clientForm();$('#newArrears').onclick=arrearsForm;$('#newPayment').onclick=()=>paymentForm();$('#renameClient').onclick=()=>{const c=client(currentClient);if(c)clientForm(c);};$('#search').oninput=renderAll;$('#prev').onclick=()=>changeMonth(-1);$('#next').onclick=()=>changeMonth(1);$('#monthToggle').onclick=()=>{showMonth=!showMonth;renderAll();};$('#today').onclick=()=>{selected=todayISO();month=selected.slice(0,7);showMonth=false;renderAll();};$('#close').onclick=closeDialog;$('#modal').onclick=e=>{if(e.target===$('#modal'))closeDialog();};document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDialog();});$('#demoToggle').onclick=()=>setDemo(!demo);$('#leaveDemo').onclick=()=>setDemo(false);
 $('#exportBackup').onclick=()=>{if(demo)return;const url=URL.createObjectURL(new Blob([JSON.stringify({app:'Agenda Maria',version:2,data:real},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='agenda-maria-'+todayISO()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 $('#importBackup').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||demo)return;try{const x=JSON.parse(await f.text());if(x.app!=='Agenda Maria')throw Error();const incoming=x.version===1?migrate(x.jobs):x.version===2?x.data:null;if(!validData(incoming))throw Error();if(confirm('Il backup sostituirà i dati reali attuali. Continuare?')&&commit(incoming)){currentClient=null;go('home');toast('Backup ripristinato');}}catch(e){alert('Backup non valido. Nessun dato modificato.');}};
+$('#downloadDaily').onclick=()=>{if(demo)return;try{const key=$('#dailyBackupList').value;if(!dailyKeys().includes(key))return;const raw=localStorage.getItem(key),x=JSON.parse(raw);if(x.app!=='Agenda Maria'||x.version!==2||!validData(x.data))throw Error();downloadSnapshot(raw,key.slice(DAILY_PREFIX.length));}catch(e){alert('Copia non leggibile. Nessun dato modificato.');}};
 const query=new URLSearchParams(location.search);
-if(query.get('demo')==='1')setDemo(true);else renderAll();
+if(query.get('demo')==='1')setDemo(true);else {dailyBackup();renderAll();}
 const REMINDER_SENT='agenda-maria-reminders-v1';
 let reminderBusy=false,swReg=null;
 function updateReminderStatus(){
@@ -330,6 +358,8 @@ if(typeof navigator!=='undefined'){
  updateReminderStatus();
  if(navigator.serviceWorker)navigator.serviceWorker.register('./reminder-sw.js').then(reg=>{swReg=reg;return navigator.serviceWorker.ready;}).then(reg=>{swReg=reg;checkReminders();}).catch(()=>{$('#reminderStatus').textContent='Notifiche del telefono non disponibili. Usa i promemoria nell’agenda.';});
  setInterval(checkReminders,30000);
+ setInterval(()=>{if(!demo){dailyBackup();dailyStatus();}},60000);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!demo){dailyBackup();dailyStatus();}});
  document.addEventListener('visibilitychange',()=>{if(!document.hidden){updateReminderStatus();checkReminders();}});
 }
 function openReminder(id){if(demo||!id)return;const j=data.jobs.find(x=>x.id===id);if(j&&j.kind==='job'&&j.price===null){currentClient=j.clientId;selected=j.date;month=j.date.slice(0,7);showMonth=false;go('home');reminderForm(j);}else toast('Questo lavoro è già registrato o non esiste più.');}
